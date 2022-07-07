@@ -33,3 +33,9 @@ Congrats! You successfully know how to install and configure ADB GUI.
 # Problems
 ## Java is not recognized as an internal or external command, operable program, or batch file.
 You either did not install Java or have not already configured the environment variable for Java. Reinstall Java and make sure the environment variable in "path" has "C:\Program Files\Java".
+
+# Options
+## Launching ADB GUI from File Explorer
+Launching ADB GUI from File Explorer does not provide a debugger. This is the most common way to run any program.
+## Launching ADB GUI using the cmd
+Launching ADB GUI from cmd provides a debugger for the code execution. It also helps me fix problems by submitting a bug report to GitHub.
