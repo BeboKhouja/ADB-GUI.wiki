@@ -6,27 +6,27 @@ This page shows how to get started with ADB GUI.
 * Configuring
 * Install ADB GUI
 
-1. Install Java 17.0.2 or later
+1. Install Java 17.0.2 or later <br>
 First download Java from Oracle's website:
-https://www.java.com/en/download/
+https://www.java.com/en/download/ <br>
 If you are in Ubuntu click the link above or type in this command:
-`sudo apt-get install openjdk-17-jre`
-2. Install adb
-To install adb download adb from the official Android Developers page.
-https://developer.android.com/studio/releases/platform-tools#downloads
+`sudo apt-get install openjdk-17-jre` <br>
+2. Install adb <br>
+To install adb download adb from the official Android Developers page:
+https://developer.android.com/studio/releases/platform-tools#downloads <br>
 If you are in Ubuntu click the link above or type in this command:
-`sudo apt-get install adb`
-3. Configuring
-**Note: This step only applies to the Windows version of ADB GUI.**
-3a. Put it on the root folder "C:\adb".
-3b. Put an environment variable in PATH called "C:\adb".
-3c. Restart your computer.
-We are getting closer!
-4. Install ADB GUI
-It's easy and straightforward.
-4a. Click the "ADB GUI.jar" link
-4b. Click "view raw"
-4c. The "ADB GUI.jar" is saved to "C:\Users\User\Downloads".
+`sudo apt-get install adb` <br>
+3. Configuring <br>
+**Note: This step only applies to the Windows version of ADB GUI.** <br>
+3a. Put it on the root folder "C:\adb". <br>
+3b. Put an environment variable in PATH called "C:\adb". <br>
+3c. Restart your computer. <br>
+We are getting closer! <br>
+4. Install ADB GUI <br>
+It's easy and straightforward. <br>
+4a. Click the "ADB GUI.jar" link <br>
+4b. Click "view raw" <br>
+4c. The "ADB GUI.jar" is saved to "C:\Users\User\Downloads". <br> <br>
 
 Congrats! You successfully know how to install and configure ADB GUI.
 
