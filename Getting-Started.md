@@ -24,9 +24,9 @@ If you are in Ubuntu click the link above or type in this command:
 We are getting closer! <br>
 4. Install ADB GUI <br>
 It's easy and straightforward. <br>
-4a. Click the "ADB GUI.jar" link <br>
-4b. Click "view raw" <br>
-4c. The "ADB GUI.jar" is saved to "C:\Users\User\Downloads". <br> <br>
+4a. Click the latest release.<br>
+4b. Scroll down and click ADB GUI.zip <br>
+4c. The "ADB GUI.zip" is saved to "C:\Users\User\Downloads". <br> <br>
 
 Congrats! You successfully know how to install and configure ADB GUI.
 
